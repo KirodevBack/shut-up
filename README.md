@@ -2,7 +2,7 @@
 
 shut up is a tiny tray app that puts discord, spotify and your browser in efficiency mode so they stop eating your ram and cpu in the background.
 right click the icon, go to **shut it up**, tick what you want to calm down. untick it (or quit) and everything goes back to normal.
-
+# Discord phoenix is out, check it! ( only nitro users )
 ## why
 
 discord is rewriting its desktop app in rust to replace electron ([discord phoenix](https://www.tweaktown.com/news/114511/discord-is-replacing-electron-with-a-native-rust-desktop-app-early-windows-build-uses-just-290mb-of-ram/index.html)), and the early build uses way less ram. i couldn't wait for it to come out, so i made this.
